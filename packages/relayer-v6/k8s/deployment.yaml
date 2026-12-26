@@ -24,7 +24,7 @@ spec:
               mountPath: /app/data
       containers:
         - name: relayer
-          image: ika-relayer:1.1
+          image: ika-relayer:2.1
           imagePullPolicy: Never
           ports:
             - containerPort: 3001
@@ -64,10 +64,10 @@ spec:
           resources:
             requests:
               cpu: 250m
-              memory: 256Mi
+              memory: 512Mi
             limits:
-              cpu: "1"
-              memory: 1Gi
+              cpu: "2"
+              memory: 4Gi
       volumes:
         - name: relayer-data
           persistentVolumeClaim:
